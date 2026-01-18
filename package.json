@@ -1,0 +1,25 @@
+{
+  "name": "prj_01_cursor_test",
+  "version": "1.0.0",
+  "description": "Basho Website",
+  "main": "script.js",
+  "scripts": {
+    "test": "cypress run",
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MikeMcCaffery/prj_01_cursor_test.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/MikeMcCaffery/prj_01_cursor_test/issues"
+  },
+  "homepage": "https://github.com/MikeMcCaffery/prj_01_cursor_test#readme",
+  "devDependencies": {
+    "cypress": "^14.4.0"
+  }
+}
